@@ -5,6 +5,7 @@
 }
 
 body {
+  background-image: url(/images/blue-stripes-2.png);
   background-color: var(--background);
   color: var(--foreground);
   font-family: sans-serif;
