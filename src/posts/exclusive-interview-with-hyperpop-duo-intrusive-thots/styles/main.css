@@ -1,4 +1,9 @@
 
+::selection {
+  background-color: white;
+  color: var(--midnight-violet);
+}
+
 body {
     font-family: sans-serif;
     background-color: var(--midnight-violet);
