@@ -1,5 +1,5 @@
 
-@media (max-width: 636px) or (max-height: 50em) {
+@media (max-width: 636px) or (max-height:60em) {
   body {
     display: block;
     height: auto;
@@ -11,6 +11,14 @@
     font-size: 1.2em;
   }
 }
+
+
+@media (max-width: 569px) {
+  .games {
+    flex-direction: column;
+  }
+}
+
 
 @media (max-width: 330px) {
   .profile-pic {

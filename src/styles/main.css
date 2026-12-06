@@ -46,6 +46,10 @@ a:hover {
   max-width: 50em;
 }
 
+.games {
+  display: flex;
+  gap: 1em;
+}
 .bubble-border {
   border: 1.5em solid transparent;
   border-image: url(/images/border.png) 56 round;
