@@ -18,7 +18,7 @@ function handle_imports() {
     template_name=${arguments[0]:1:-1}
     command_for_json=${arguments[1]:1:-1}
     mode="object"
-    if [ ${#arguments[@]} > 2 ]
+    if [ ${#arguments[@]} -gt 2 ]
     then
       mode=${arguments[2]:1:-1}
     fi
