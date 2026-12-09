@@ -91,6 +91,7 @@ a:hover {
 
 a.emoji-link {
   white-space: nowrap;
+  margin-right: -3px;
 }
 
 a.emoji-link:hover .text {
