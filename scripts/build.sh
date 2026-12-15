@@ -49,6 +49,12 @@ then
   cp -r $in_directory/images $out_directory
 fi
 
+if [ -d "$in_directory/music" ]
+then
+  cp -r $in_directory/music $out_directory
+fi
+
+
 if [ $posts -eq 1 ]
 then
   if [ -d $in_directory/posts ]
